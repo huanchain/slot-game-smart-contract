@@ -1,0 +1,15 @@
+{
+  "name": "lost-slot-web3",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lost Slot — Full-stack Web3 Slot Game with Solidity smart contracts, Hardhat, ReactJS, and web3.js",
+  "scripts": {
+    "install:all": "npm --prefix contracts install && npm --prefix frontend install",
+    "compile": "npm --prefix contracts run compile",
+    "test:contracts": "npm --prefix contracts test",
+    "node": "npm --prefix contracts run node",
+    "deploy:local": "npm --prefix contracts run deploy:local",
+    "dev": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build"
+  }
+}

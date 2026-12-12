@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+contracts/node_modules/
+frontend/node_modules/
+
+# Hardhat artifacts & cache
+contracts/cache/
+contracts/artifacts/
+contracts/typechain-types/
+
+# Frontend build
+frontend/dist/
+frontend/.vite/
+
+# Netlify local link state
+.netlify/
+
+# Environment files
+.env
+.env.local
+contracts/.env
+frontend/.env
+frontend/.env.local
+
+# OS & Editor
+.DS_Store
+*.log
+npm-debug.log*
